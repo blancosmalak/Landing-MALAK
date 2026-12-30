@@ -52,6 +52,7 @@
     <link rel="stylesheet" href="./css/styles.css?v=7">
     <link rel="stylesheet" href="./css/whatsapp-flotante.css?v=1">
     <link rel="stylesheet" href="./css/sucursales.css?v=3">
+    <link rel="stylesheet" href="./css/cama.css?v=1">
 </head>
 
 <body>
@@ -250,6 +251,104 @@
                     Empresa 100% oaxaqueña
                 </p>
 
+            </div>
+        </section>
+
+        <section class="cama-arma" id="arma-tu-cama" aria-labelledby="cama-titulo">
+            <div class="cama-sticky">
+                <div class="cama-head">
+                    <span class="section-label">Arma una habitación</span>
+                    <h2 id="cama-titulo">Una cama de hotel, capa por capa</h2>
+                    <p class="cama-hint" aria-hidden="true">Baja para armarla</p>
+                </div>
+
+                <div class="cama-stage">
+                    <svg class="cama-svg" viewBox="0 10 600 330" role="img" aria-label="Cama armada con blancos MALAK: cubre colchón, sábana de 300 hilos, duvet, almohadas y toalla">
+                        <defs>
+                            <linearGradient id="cm-sh" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#ffffff"/>
+                                <stop offset="1" stop-color="#e9e6de"/>
+                            </linearGradient>
+                            <linearGradient id="cm-puff" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#ffffff"/>
+                                <stop offset=".7" stop-color="#f3f1ec"/>
+                                <stop offset="1" stop-color="#dedad0"/>
+                            </linearGradient>
+                            <clipPath id="cm-funda-clip">
+                                <path d="M98 162 H502 L530 200 V286 Q530 300 516 300 H84 Q70 300 70 286 V200 Z"/>
+                            </clipPath>
+                        </defs>
+
+                        <ellipse cx="300" cy="326" rx="270" ry="10" fill="#12281f" opacity=".10"/>
+
+                        <!-- Cabecera y base -->
+                        <rect x="88" y="30" width="424" height="150" rx="16" fill="#1e4a3b"/>
+                        <rect x="104" y="44" width="392" height="96" rx="10" fill="none" stroke="#a9a55c" stroke-opacity=".45"/>
+                        <rect x="74" y="262" width="452" height="44" rx="8" fill="#12281f"/>
+                        <rect x="88" y="304" width="14" height="16" rx="3" fill="#12281f"/>
+                        <rect x="498" y="304" width="14" height="16" rx="3" fill="#12281f"/>
+
+                        <!-- 1. Colchón -->
+                        <g class="cm-layer" data-step="0">
+                            <path d="M124 140 H476 L516 196 H84 Z" fill="#ece6d6"/>
+                            <rect x="84" y="196" width="432" height="68" rx="8" fill="#e2dac6"/>
+                            <path d="M96 214 H504 M96 246 H504" stroke="#cfc5ab" stroke-dasharray="3 7"/>
+                        </g>
+
+                        <!-- 2. Cubre colchón -->
+                        <a class="cm-layer" data-step="1" href="./catalogo-cubrecolchones.html#gold-impermeable" aria-label="Cubre colchón Gold Acolchado Impermeable">
+                            <path d="M122 137 H478 L519 194 H81 Z" fill="#ffffff" stroke="#d9d4c7"/>
+                            <path d="M180 137 L146 194 M240 137 L224 194 M300 137 V194 M360 137 L376 194 M420 137 L454 194 M108 156 H492 M95 175 H505" stroke="#e3dfd4"/>
+                            <rect x="81" y="193" width="438" height="18" rx="4" fill="#f7f6f2" stroke="#d9d4c7"/>
+                        </a>
+
+                        <!-- 3. Sábana 300 hilos -->
+                        <a class="cm-layer" data-step="2" href="./catalogo-sabanas.html#juego-300" aria-label="Juego de sábanas 300 hilos">
+                            <path d="M120 134 H480 L522 192 V272 Q522 280 514 280 H86 Q78 280 78 272 V192 Z" fill="url(#cm-sh)" stroke="#d6d1c3"/>
+                            <path d="M78 192 H522" stroke="#e1ddd2"/>
+                            <path d="M120 270 q30 -6 60 0 M260 272 q34 -7 68 0 M420 270 q30 -6 60 0" stroke="#e1ddd2" fill="none"/>
+                        </a>
+
+                        <!-- 4. Funda de duvet con el inserto adentro -->
+                        <g class="cm-layer" data-step="3">
+                            <a href="./catalogo-duvet.html#funda" aria-label="Funda de duvet 100% algodón">
+                                <path class="cm-funda" d="M98 162 H502 L530 200 V286 Q530 300 516 300 H84 Q70 300 70 286 V200 Z" fill="#fbfbf9" stroke="#d3cec0"/>
+                            </a>
+                            <a href="./catalogo-duvet.html#inserto" aria-label="Inserto Microgel Pluma" clip-path="url(#cm-funda-clip)">
+                                <g class="cm-inserto">
+                                    <path d="M98 162 H502 L530 200 V286 Q530 300 516 300 H84 Q70 300 70 286 V200 Z" fill="url(#cm-puff)"/>
+                                    <path d="M160 162 L124 300 M232 162 L214 300 M300 162 V300 M368 162 L386 300 M440 162 L476 300" stroke="#e4e0d6" stroke-width="2"/>
+                                    <path d="M76 240 Q300 232 524 240" stroke="#e4e0d6" stroke-width="2" fill="none"/>
+                                </g>
+                            </a>
+                            <path d="M98 162 H502 L509 171 H91 Z" fill="#ffffff" stroke="#d3cec0" pointer-events="none"/>
+                        </g>
+
+                        <!-- 5. Almohadas -->
+                        <a class="cm-layer" data-step="4" href="./catalogo-almohadas.html#500-hilos" aria-label="Almohadas 500 Hilos Premium">
+                            <rect x="132" y="100" width="152" height="48" rx="22" fill="url(#cm-puff)" stroke="#d6d1c3"/>
+                            <rect x="316" y="100" width="152" height="48" rx="22" fill="url(#cm-puff)" stroke="#d6d1c3"/>
+                            <path d="M150 124 Q208 117 266 124 M334 124 Q392 117 450 124" stroke="#e4e0d6" fill="none"/>
+                        </a>
+
+                        <!-- 6. Toalla doblada -->
+                        <a class="cm-layer" data-step="5" href="./catalogo-toallas.html#torzal" aria-label="Toalla Torzal">
+                            <path d="M252 180 H348 L356 192 H244 Z" fill="#ffffff" stroke="#d3cec0"/>
+                            <rect x="244" y="192" width="112" height="11" rx="3" fill="#f6f5f1" stroke="#d3cec0"/>
+                            <rect x="244" y="203" width="112" height="9" rx="3" fill="#ffffff" stroke="#d3cec0"/>
+                            <path d="M244 197.5 H356" stroke="#a9a55c" stroke-opacity=".55"/>
+                        </a>
+                    </svg>
+                </div>
+
+                <ol class="cama-steps">
+                    <li data-step="0"><b>Tu colchón</b><span>La base de la habitación.</span></li>
+                    <li data-step="1"><a href="./catalogo-cubrecolchones.html#gold-impermeable"><b>Gold Acolchado Impermeable</b><span>Cubre colchón con cajón de 40 cm.</span></a></li>
+                    <li data-step="2"><a href="./catalogo-sabanas.html#juego-300"><b>Juego 300 hilos</b><span>Sábanas 100% algodón, plana y fundas.</span></a></li>
+                    <li data-step="3"><a href="./catalogo-duvet.html#inserto"><b>Inserto Microgel Pluma + Funda 100% algodón</b><span>El inserto entra en la funda y viste la cama.</span></a></li>
+                    <li data-step="4"><a href="./catalogo-almohadas.html#500-hilos"><b>500 Hilos Premium</b><span>Almohadas de hotel, se venden por par.</span></a></li>
+                    <li data-step="5"><a href="./catalogo-toallas.html#torzal"><b>Torzal</b><span>Toalla de línea blanca, doblada al pie.</span></a></li>
+                </ol>
             </div>
         </section>
 
@@ -1074,6 +1173,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="./js/main.js?v=5"></script>
+    <script src="./js/cama.js?v=1" defer></script>
 
 <script>document.querySelectorAll("[data-desde]").forEach(function(e){e.textContent=new Date().getFullYear()-Number(e.dataset.desde)})</script>
 <!-- Botón flotante de WhatsApp -->
