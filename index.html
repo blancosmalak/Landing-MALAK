@@ -51,6 +51,7 @@
 
     <link rel="stylesheet" href="./css/styles.css?v=7">
     <link rel="stylesheet" href="./css/whatsapp-flotante.css?v=1">
+    <link rel="stylesheet" href="./css/sucursales.css?v=1">
 </head>
 
 <body>
@@ -220,7 +221,7 @@
                 </span>
 
                 <h1>
-                    El único proveedor especializado en blancos hoteleros en Oaxaca
+                    Especialistas en blancos hoteleros en Oaxaca desde 1992
                 </h1>
 
                 <p class="hero-description">
@@ -553,7 +554,7 @@
                         Tradición familiar
                     </span>
 
-                    <strong>34 años</strong>
+                    <strong><span data-desde="1992">34</span> años</strong>
 
                     <p>
                         Una historia de experiencia, evolución y atención personalizada
@@ -571,6 +572,50 @@
 
         </section>
 
+
+        <section class="branches-section" id="sucursales">
+            <div class="branches-container">
+                <div class="branches-head">
+                    <div>
+                        <span class="branches-eyebrow">Sucursales</span>
+                        <h2>Visítanos en Oaxaca</h2>
+                    </div>
+                    <p>Tres sucursales para ver y tocar la calidad de los blancos antes de tu pedido.</p>
+                </div>
+                <div class="branches-grid">
+                <article class="branch-card">
+                    <small>Oaxaca de Juárez</small>
+                    <h3>Matriz</h3>
+                    <address>Prolongación de C. de Nuño del Mercado 504,<br>68000 Oaxaca de Juárez, Oax.</address>
+                    <p class="branch-hours">Atención: 9:00 a 17:00<br>Por teléfono: 10:00 a 17:00</p>
+                    <div class="branch-actions">
+                        <a class="branch-map" href="https://www.google.com/maps/search/?api=1&query=MALAK%20blancos%20Prolongaci%C3%B3n%20de%20C.%20de%20Nu%C3%B1o%20del%20Mercado%20504%2C%2068000%20Oaxaca%20de%20Ju%C3%A1rez%2C%20Oax." target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+                        <a class="branch-wa" href="https://wa.me/529511133384" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    </div>
+                </article>
+                <article class="branch-card">
+                    <small>Oaxaca de Juárez</small>
+                    <h3>Reforma</h3>
+                    <address>Sabinos 319B, Reforma,<br>68020 Oaxaca de Juárez, Oax.</address>
+                    <p class="branch-hours">Atención: 10:00 a 18:00</p>
+                    <div class="branch-actions">
+                        <a class="branch-map" href="https://www.google.com/maps/search/?api=1&query=MALAK%20blancos%20Sabinos%20319B%2C%20Reforma%2C%2068020%20Oaxaca%20de%20Ju%C3%A1rez%2C%20Oax." target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+                        <a class="branch-wa" href="https://wa.me/529511133384" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    </div>
+                </article>
+                <article class="branch-card">
+                    <small>Costa de Oaxaca</small>
+                    <h3>Puerto Escondido</h3>
+                    <address>Costera SN, Centro,<br>71984 Puerto Escondido, Oax.</address>
+                    <p class="branch-hours">Atención: 10:00 a 17:00</p>
+                    <div class="branch-actions">
+                        <a class="branch-map" href="https://www.google.com/maps/search/?api=1&query=MALAK%20blancos%20Costera%20SN%2C%20Centro%2C%2071984%20Puerto%20Escondido%2C%20Oax." target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+                        <a class="branch-wa" href="https://wa.me/529511133384" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    </div>
+                </article>
+                </div>
+            </div>
+        </section>
 
         <section class="contact-section" id="solicitud">
 
@@ -975,6 +1020,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="./js/main.js?v=4"></script>
 
+<script>document.querySelectorAll("[data-desde]").forEach(function(e){e.textContent=new Date().getFullYear()-Number(e.dataset.desde)})</script>
 <!-- Botón flotante de WhatsApp -->
 <a class="wa-flotante" href="https://wa.me/529511133384?text=Hola%2C%20me%20interesa%20cotizar%20blancos%20con%20MALAK." target="_blank" rel="noopener noreferrer" aria-label="Escribir a MALAK por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.2-.5-.3Z"/></svg></a>
 </body>

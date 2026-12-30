@@ -221,3 +221,25 @@ body:not([data-page=catalogo]) .filters{top:117px}
 .next b{font:800 24px "Inter Tight",sans-serif;color:#fff}
 .p .pic.contain img{object-fit:contain;padding:10px}
 .p .pic.contain:hover img{transform:none}
+
+/* ---------- Menú igual al del inicio ---------- */
+.mk-nav{align-items:center}
+.mk-drop{position:relative}
+.mk-drop summary{list-style:none;cursor:pointer;font-size:15px;font-weight:600;padding:8px 14px;border-radius:99px;color:var(--mute)}
+.mk-drop summary::-webkit-details-marker{display:none}
+.mk-drop[open] summary,.mk-drop summary:hover{color:var(--ink)}
+.mk-drop-menu{position:absolute;top:calc(100% + 8px);left:0;min-width:300px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:0 14px 30px #0002;display:grid;gap:2px;z-index:40}
+.mk-drop-menu a{display:block;text-decoration:none;padding:10px 12px;border-radius:12px;color:var(--ink)}
+.mk-drop-menu a:hover{background:var(--chip)}
+.mk-drop-menu strong{display:block;font-size:14px}
+.mk-drop-menu span{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.mk-phone{font-weight:700;color:var(--green);text-decoration:none;white-space:nowrap;font-size:15px}
+.mk-phone-m{display:none}
+@media(max-width:1020px) and (min-width:761px){.mk-phone{display:none}}
+@media(max-width:760px){
+  .mk-phone{display:none}
+  .mk-nav{align-items:stretch}
+  .mk-drop summary{padding:14px 12px;font-size:16px}
+  .mk-drop-menu{position:static;box-shadow:none;border:0;padding:0 0 0 8px;min-width:0;background:transparent}
+  .mk-phone-m{display:block;color:var(--green)!important;font-weight:700}
+}

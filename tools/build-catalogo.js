@@ -55,12 +55,20 @@ function header(waMsg, active) {
   return `<header class="mk-header"><div class="wrap bar">
   <a class="brand" href="./index.html" aria-label="Ir al inicio de MALAK"><img src="./img/logo.png" alt="MALAK Distribuidora de Blancos" width="120" height="40"></a>
   <nav class="mk-nav" id="mkNav" aria-label="Navegación principal">
-    <a href="./index.html">Inicio</a>
     <a href="./catalogo.html" aria-current="page">Catálogo</a>
     <a href="./nosotros.html">Nosotros</a>
-    <a href="./capacitacion.html">Capacitación</a>
+    <details class="mk-drop">
+      <summary>Recursos <span aria-hidden="true">⌄</span></summary>
+      <div class="mk-drop-menu">
+        <a href="./capacitacion.html"><strong>Capacitación para hoteles</strong><span>Guía de lavandería y cuidado de blancos</span></a>
+        <a href="./calculadora-costos-malak_1.html"><strong>Calculadora de costos</strong><span>Calcula el costo de tus procesos de lavandería</span></a>
+        <a href="./costo-por-habitacion.html"><strong>Costo por habitación</strong><span>Calcula cuánto te cuesta operar cada habitación vendida</span></a>
+      </div>
+    </details>
+    <a class="mk-phone-m" href="https://wa.me/${data.wa}" target="_blank" rel="noopener">951 113 3384</a>
   </nav>
-  <a class="cta wa" target="_blank" rel="noopener" href="${waLink(waMsg)}">Cotizar</a>
+  <a class="mk-phone" href="https://wa.me/${data.wa}" target="_blank" rel="noopener">951 113 3384</a>
+  <a class="cta" href="./index.html#solicitud">Contáctanos</a>
   <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mkNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div>${active ? "\n" + catnav(active) : ""}</header>`;
 }
