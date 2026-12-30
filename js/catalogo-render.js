@@ -51,7 +51,7 @@
     const photos = allImgs(p).length;
     const photoDots = p.c && p.c.some(c => c.img);
     return `<article class="p" id="${esc(p.id)}" data-id="${esc(p.id)}">
-  <button class="pic" type="button" data-open="1" aria-label="Ver ${esc(p.n)}">${visual(p, s)}<span class="tag">${esc(p.t)}</span>${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}${photos > 1 ? `<span class="n">${photos} fotos</span>` : ""}</button>
+  <button class="pic${p.fit === "contain" ? " contain" : ""}" type="button" data-open="1" aria-label="Ver ${esc(p.n)}">${visual(p, s)}<span class="tag">${esc(p.t)}</span>${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}${photos > 1 ? `<span class="n">${photos} fotos</span>` : ""}</button>
   <div class="body">
     <h3>${esc(p.n)}</h3>
     <p class="sub">${esc(p.d)}</p>

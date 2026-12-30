@@ -154,7 +154,7 @@
   /* ---------- Hoja de detalle ---------- */
   function slides(p) {
     const imgs = R.allImgs(p);
-    if (imgs.length) return imgs.map(k => `<img src="${src(k)}" alt="${esc(p.n)}" loading="lazy" decoding="async">`).join("");
+    if (imgs.length) return imgs.map(k => `<img src="${src(k)}" alt="${esc(p.n)}" loading="lazy" decoding="async"${p.fit === "contain" ? ' style="object-fit:contain"' : ""}>`).join("");
     if (p.c && p.c.length) return p.c.map(c => `<div style="background:${fill(c)}"></div>`).join("");
     return `<div>${R.visual(p, sel[p.id])}</div>`;
   }

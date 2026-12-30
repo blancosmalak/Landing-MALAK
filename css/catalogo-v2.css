@@ -219,3 +219,5 @@ body:not([data-page=catalogo]) .filters{top:117px}
 .next{margin:0 0 64px}
 .next a{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;text-decoration:none;background:var(--deep);color:#dfe8e2;border-radius:24px;padding:24px 26px}
 .next b{font:800 24px "Inter Tight",sans-serif;color:#fff}
+.p .pic.contain img{object-fit:contain;padding:10px}
+.p .pic.contain:hover img{transform:none}
