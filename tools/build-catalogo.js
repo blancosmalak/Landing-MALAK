@@ -77,7 +77,7 @@ function shared(waMsg) {
   return `<footer class="mk-footer"><div class="wrap">
   <img src="./img/MALAK3.png" alt="MALAK Distribuidora de Blancos" loading="lazy">
   <p>Distribuidora de Blancos · Oaxaca</p>
-  <nav aria-label="Enlaces del pie"><a href="./catalogo.html">Catálogo</a><a href="./nosotros.html">Nosotros</a><a href="./index.html">Inicio</a></nav>
+  <nav aria-label="Enlaces del pie"><a href="./catalogo.html">Catálogo</a><a href="./index.html#compras">Compras y envíos</a><a href="./index.html#sucursales">Sucursales</a><a href="./nosotros.html">Nosotros</a><a href="./index.html">Inicio</a></nav>
 </div></footer>
 
 <a class="fab wa" target="_blank" rel="noopener" href="${waLink(waMsg)}" aria-label="Escribir a MALAK por WhatsApp">${WA_ICON}</a>
@@ -156,7 +156,7 @@ ${R.tiles(list)}
   <h2>¿Vas a equipar un hotel?</h2>
   <div class="steps">
     <div class="step"><b>1</b><h3>Elige líneas y medidas</h3><p>Cada producto muestra foto, medida y peso a la vista.</p></div>
-    <div class="step"><b>2</b><h3>Agrégalas a tu lista</h3><p>Ajusta cantidades sin salir del catálogo, aunque cambies de categoría.</p></div>
+    <div class="step"><b>2</b><h3>Agrégalas a tu lista</h3><p>Ajusta cantidades sin salir del catálogo, aunque cambies de categoría. Sin mínimo de compra.</p></div>
     <div class="step"><b>3</b><h3>Envíala por WhatsApp</h3><p>El mensaje sale armado con todo lo que elegiste.</p></div>
   </div>
   <a class="cta" href="./catalogo-toallas.html">Empezar con toallas →</a>
