@@ -52,7 +52,7 @@
     <link rel="stylesheet" href="./css/styles.css?v=7">
     <link rel="stylesheet" href="./css/whatsapp-flotante.css?v=1">
     <link rel="stylesheet" href="./css/sucursales.css?v=3">
-    <link rel="stylesheet" href="./css/cama.css?v=1">
+    <link rel="stylesheet" href="./css/cama.css?v=2">
 </head>
 
 <body>
@@ -318,7 +318,7 @@
                 </div>
 
                 <div class="cama-stage">
-                    <svg class="cama-svg" viewBox="0 10 600 330" role="img" aria-label="Cama armada con blancos MALAK: cubre colchón, sábana de 300 hilos, duvet, almohadas y toalla">
+                    <svg class="cama-svg" viewBox="0 10 600 330" role="img" aria-label="Cama armada con blancos MALAK: cubre colchón, juego de sábanas, duvet, almohadas, pie de cama, frazada y toallas">
                         <defs>
                             <linearGradient id="cm-sh" x1="0" y1="0" x2="0" y2="1">
                                 <stop offset="0" stop-color="#ffffff"/>
@@ -351,14 +351,14 @@
                         </g>
 
                         <!-- 2. Cubre colchón -->
-                        <a class="cm-layer" data-step="1" href="./catalogo-cubrecolchones.html#gold-impermeable" aria-label="Cubre colchón Gold Acolchado Impermeable">
+                        <a class="cm-layer" data-step="1" href="./catalogo-cubrecolchones.html" aria-label="Cubre colchón">
                             <path d="M122 137 H478 L519 194 H81 Z" fill="#ffffff" stroke="#d9d4c7"/>
                             <path d="M180 137 L146 194 M240 137 L224 194 M300 137 V194 M360 137 L376 194 M420 137 L454 194 M108 156 H492 M95 175 H505" stroke="#e3dfd4"/>
                             <rect x="81" y="193" width="438" height="18" rx="4" fill="#f7f6f2" stroke="#d9d4c7"/>
                         </a>
 
-                        <!-- 3. Sábana 300 hilos -->
-                        <a class="cm-layer" data-step="2" href="./catalogo-sabanas.html#juego-300" aria-label="Juego de sábanas 300 hilos">
+                        <!-- 3. Juego de sábanas -->
+                        <a class="cm-layer" data-step="2" href="./catalogo-sabanas.html" aria-label="Juego de sábanas">
                             <path d="M120 134 H480 L522 192 V272 Q522 280 514 280 H86 Q78 280 78 272 V192 Z" fill="url(#cm-sh)" stroke="#d6d1c3"/>
                             <path d="M78 192 H522" stroke="#e1ddd2"/>
                             <path d="M120 270 q30 -6 60 0 M260 272 q34 -7 68 0 M420 270 q30 -6 60 0" stroke="#e1ddd2" fill="none"/>
@@ -366,10 +366,10 @@
 
                         <!-- 4. Funda de duvet con el inserto adentro -->
                         <g class="cm-layer" data-step="3">
-                            <a href="./catalogo-duvet.html#funda" aria-label="Funda de duvet 100% algodón">
+                            <a href="./catalogo-duvet.html" aria-label="Funda de duvet">
                                 <path class="cm-funda" d="M98 162 H502 L530 200 V286 Q530 300 516 300 H84 Q70 300 70 286 V200 Z" fill="#fbfbf9" stroke="#d3cec0"/>
                             </a>
-                            <a href="./catalogo-duvet.html#inserto" aria-label="Inserto Microgel Pluma" clip-path="url(#cm-funda-clip)">
+                            <a href="./catalogo-duvet.html" aria-label="Inserto de duvet" clip-path="url(#cm-funda-clip)">
                                 <g class="cm-inserto">
                                     <path d="M98 162 H502 L530 200 V286 Q530 300 516 300 H84 Q70 300 70 286 V200 Z" fill="url(#cm-puff)"/>
                                     <path d="M160 162 L124 300 M232 162 L214 300 M300 162 V300 M368 162 L386 300 M440 162 L476 300" stroke="#e4e0d6" stroke-width="2"/>
@@ -380,29 +380,47 @@
                         </g>
 
                         <!-- 5. Almohadas -->
-                        <a class="cm-layer" data-step="4" href="./catalogo-almohadas.html#500-hilos" aria-label="Almohadas 500 Hilos Premium">
+                        <a class="cm-layer" data-step="4" href="./catalogo-almohadas.html" aria-label="Almohadas">
                             <rect x="132" y="100" width="152" height="48" rx="22" fill="url(#cm-puff)" stroke="#d6d1c3"/>
                             <rect x="316" y="100" width="152" height="48" rx="22" fill="url(#cm-puff)" stroke="#d6d1c3"/>
                             <path d="M150 124 Q208 117 266 124 M334 124 Q392 117 450 124" stroke="#e4e0d6" fill="none"/>
                         </a>
 
-                        <!-- 6. Toalla doblada -->
-                        <a class="cm-layer" data-step="5" href="./catalogo-toallas.html#torzal" aria-label="Toalla Torzal">
-                            <path d="M252 180 H348 L356 192 H244 Z" fill="#ffffff" stroke="#d3cec0"/>
-                            <rect x="244" y="192" width="112" height="11" rx="3" fill="#f6f5f1" stroke="#d3cec0"/>
-                            <rect x="244" y="203" width="112" height="9" rx="3" fill="#ffffff" stroke="#d3cec0"/>
-                            <path d="M244 197.5 H356" stroke="#a9a55c" stroke-opacity=".55"/>
+                        <!-- 6. Pie de cama artesanal -->
+                        <g class="cm-layer" data-step="5" aria-label="Pie de cama artesanal">
+                            <path d="M83 182 H517 L530 200 H70 Z" fill="#f4efe2" stroke="#d3cec0"/>
+                            <rect x="70" y="200" width="460" height="40" rx="3" fill="#f4efe2" stroke="#d3cec0"/>
+                            <path d="M70 207 H530 M70 233 H530 M80 186 H520" stroke="#a9a55c" stroke-opacity=".7"/>
+                            <path d="M70 220 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7 l10 7 l10 -7" stroke="#1e4a3b" stroke-opacity=".45" fill="none"/>
+                        </g>
+
+                        <!-- 7. Frazada doblada en una esquina -->
+                        <a class="cm-layer" data-step="6" href="./catalogo-cobertor-ligero.html" aria-label="Frazada">
+                            <path d="M122 166 H214 L220 177 H116 Z" fill="#ffffff" stroke="#d3cec0"/>
+                            <rect x="116" y="177" width="104" height="10" rx="3" fill="#f6f5f1" stroke="#d3cec0"/>
+                            <rect x="116" y="187" width="104" height="10" rx="3" fill="#ffffff" stroke="#d3cec0"/>
+                            <rect x="116" y="197" width="104" height="9" rx="3" fill="#f6f5f1" stroke="#d3cec0"/>
+                        </a>
+
+                        <!-- 8. Toallas en la otra esquina -->
+                        <a class="cm-layer" data-step="7" href="./catalogo-toallas.html" aria-label="Toallas">
+                            <path d="M386 170 H472 L478 181 H380 Z" fill="#ffffff" stroke="#d3cec0"/>
+                            <rect x="380" y="181" width="98" height="11" rx="3" fill="#f6f5f1" stroke="#d3cec0"/>
+                            <rect x="380" y="192" width="98" height="9" rx="3" fill="#ffffff" stroke="#d3cec0"/>
+                            <path d="M380 186.5 H478" stroke="#a9a55c" stroke-opacity=".55"/>
                         </a>
                     </svg>
                 </div>
 
                 <ol class="cama-steps">
-                    <li data-step="0"><b>Tu colchón</b><span>La base de la habitación.</span></li>
-                    <li data-step="1"><a href="./catalogo-cubrecolchones.html#gold-impermeable"><b>Gold Acolchado Impermeable</b><span>Cubre colchón con cajón de 40 cm.</span></a></li>
-                    <li data-step="2"><a href="./catalogo-sabanas.html#juego-300"><b>Juego 300 hilos</b><span>Sábanas 100% algodón, plana y fundas.</span></a></li>
-                    <li data-step="3"><a href="./catalogo-duvet.html#inserto"><b>Inserto Microgel Pluma + Funda 100% algodón</b><span>El inserto entra en la funda y viste la cama.</span></a></li>
-                    <li data-step="4"><a href="./catalogo-almohadas.html#500-hilos"><b>500 Hilos Premium</b><span>Almohadas de hotel, se venden por par.</span></a></li>
-                    <li data-step="5"><a href="./catalogo-toallas.html#torzal"><b>Torzal</b><span>Toalla de línea blanca, doblada al pie.</span></a></li>
+                    <li data-step="0"><b>Colchón</b><span>La base de la habitación.</span></li>
+                    <li data-step="1"><b><a href="./catalogo-cubrecolchones.html">Cubre colchón</a></b><span>Transpirable o impermeable.</span></li>
+                    <li data-step="2"><b><a href="./catalogo-sabanas.html">Juego de sábanas</a></b><span>Sábana de cajón, plana y fundas.</span></li>
+                    <li data-step="3"><b><a href="./catalogo-duvet.html">Duvet</a></b><span>El inserto entra en su funda. También puede ser <a href="./catalogo-colchas-edredones.html">edredón o colcha</a>.</span></li>
+                    <li data-step="4"><b><a href="./catalogo-almohadas.html">Almohadas</a></b><span>Para cada tipo de huésped.</span></li>
+                    <li data-step="5"><b>Pie de cama artesanal</b><span>El toque oaxaqueño al pie de la cama.</span></li>
+                    <li data-step="6"><b><a href="./catalogo-cobertor-ligero.html">Frazada</a></b><span>Doblada en una esquina, como plus.</span></li>
+                    <li data-step="7"><b><a href="./catalogo-toallas.html">Toallas</a></b><span>Listas en la otra esquina.</span></li>
                 </ol>
             </div>
         </section>
@@ -1173,7 +1191,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="./js/main.js?v=5"></script>
-    <script src="./js/cama.js?v=1" defer></script>
+    <script src="./js/cama.js?v=2" defer></script>
 
 <script>document.querySelectorAll("[data-desde]").forEach(function(e){e.textContent=new Date().getFullYear()-Number(e.dataset.desde)})</script>
 <!-- Botón flotante de WhatsApp -->
