@@ -9,8 +9,8 @@
   var inserto = sec.querySelector(".cm-inserto");
   var funda = sec.querySelector(".cm-funda");
   // Tramos del avance (0 a 1) para cada capa. La 3 tiene dos tiempos: el inserto entra y luego cae.
-  var W = [[0, .1], [.1, .24], [.24, .38], [.38, .66], [.66, .8], [.8, .92]];
-  var LIFT = [50, 120, 130, 150, 110, 90];
+  var W = [[0, .08], [.08, .19], [.19, .3], [.3, .52], [.52, .63], [.63, .74], [.74, .84], [.84, .94]];
+  var LIFT = [50, 120, 130, 150, 110, 100, 90, 90];
 
   sec.classList.add("anim");
   var ticking = false;
