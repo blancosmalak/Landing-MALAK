@@ -264,9 +264,9 @@
       file: "catalogo-duvet.html",
       name: "Fundas e insertos de duvet",
       title: "Duvet",
-      seo: "Duvet MALAK: inserto Microgel Pluma y funda 100% algodón de 300 hilos en matrimonial, queen y king size.",
+      seo: "Duvet MALAK: inserto Microgel Pluma, inserto laminado y funda 100% algodón de 300 hilos, de individual a king size.",
       area: "Hotelería",
-      lead: "Inserto Microgel Pluma y funda 100% algodón de 300 hilos, en matrimonial, queen y king size. Se cotizan por separado.",
+      lead: "Insertos Microgel Pluma y laminado, y funda 100% algodón de 300 hilos. Se cotizan por separado.",
       hero: "web/duvet-funda-duvet.webp",
       heroAlt: "Cama con funda de duvet blanca",
       cta: "Cotizar duvet",
@@ -277,6 +277,11 @@
           img: ["web/duvet-inserto-duvet.webp"],
           cols: ["Medida"],
           sz: [["Matrimonial", "205×235 cm"], ["Queen Size", "236×235 cm"], ["King Size", "265×235 cm"]] },
+        { id: "inserto-laminado", n: "Inserto laminado", g: "", t: "Inserto · opción económica", u: "piezas",
+          d: "Una opción más económica en los cuatro tamaños. Pregúntanos por sus medidas al cotizar.",
+          img: [], mono: ["Laminado", "inserto"],
+          cols: [],
+          sz: [["Individual"], ["Matrimonial"], ["Queen Size"], ["King Size"]] },
         { id: "funda", n: "Funda 100% algodón", g: "", t: "300 hilos", u: "piezas", badge: "Bajo pedido",
           d: "Producción limitada disponible bajo pedido.",
           img: ["web/duvet-funda-duvet.webp"],
@@ -290,14 +295,14 @@
       file: "catalogo-cubrecolchones.html",
       name: "Cubre colchones",
       title: "Cubre colchones",
-      seo: "Protectores de colchón MALAK: transpirables, impermeables y termorreguladores, en individual, matrimonial, queen y king size.",
+      seo: "Protectores de colchón MALAK: transpirables e impermeables, en individual, matrimonial, queen y king size.",
       area: "Hotelería",
-      lead: "Protección transpirable, impermeable y termorreguladora para cuidar el colchón. Elige el tamaño y agrégalo a tu cotización.",
+      lead: "Protección transpirable e impermeable para cuidar el colchón. Elige el tamaño y agrégalo a tu cotización.",
       hero: "web/cubrecolchones-cubrecolchon-bamboo.webp",
       heroAlt: "Cubre colchón Bamboo sobre una cama",
       cta: "Cotizar cubre colchones",
       qty: 10,
-      groups: [["transpirable", "Transpirable"], ["impermeable", "Impermeable"], ["termo", "Termorreguladora"]],
+      groups: [["transpirable", "Transpirable"], ["impermeable", "Impermeable"]],
       compare: {
         type: "table",
         title: "Compara los cubre colchones",
@@ -308,8 +313,7 @@
           ["Capitonado", "Impermeable · medio", "30 cm"],
           ["Toalla Ligero", "Impermeable · ligero", "30 cm"],
           ["Gold Acolchado Impermeable", "Impermeable · alto", "40 cm"],
-          ["Bamboo Natural", "Bamboo natural · ligero", "40 cm"],
-          ["Hilo Frío", "Termorreguladora", "–"]
+          ["Bamboo Natural", "Bamboo natural · ligero", "40 cm"]
         ]
       },
       products: [
@@ -337,12 +341,7 @@
           d: "Protección con fibra de bambú y cajón de 40 cm.",
           img: ["web/cubrecolchones-protector-bamboo-malak.webp", "web/cubrecolchones-cubrecolchon-bamboo.webp"],
           cols: ["Cajón"],
-          sz: [["Individual", "40 cm"], ["Matrimonial", "40 cm"], ["Queen Size", "40 cm"], ["King Size", "40 cm"]] },
-        { id: "hilo-frio", n: "Hilo Frío", g: "termo", t: "Termorreguladora", u: "piezas",
-          d: "Protección termorreguladora de la línea MALAK.",
-          img: [], mono: ["Hilo", "frío"],
-          cols: [],
-          sz: [["Matrimonial"], ["King Size"]] }
+          sz: [["Individual", "40 cm"], ["Matrimonial", "40 cm"], ["Queen Size", "40 cm"], ["King Size", "40 cm"]] }
       ]
     },
 
@@ -470,7 +469,7 @@
     { id: "cobertores", s: "hogar", d: "Nimbus, Bruma, Glaze y Boutique", img: "cobertores/bruma-cobalto.webp" },
     { id: "almohadas", s: "hotel", d: "Estándar, king y foam", img: "web/almohadas-almohada-500-hilos.webp" },
     { id: "colchas", s: "hotel", d: "Imperial y Burdeos", img: "web/colchas-imperial-gris.webp" },
-    { id: "duvet", s: "hotel", d: "Inserto y funda 300 hilos", img: "web/duvet-funda-duvet.webp" },
+    { id: "duvet", s: "hotel", d: "Insertos y funda 300 hilos", img: "web/duvet-funda-duvet.webp" },
     { id: "cubrecolchones", s: "hotel", d: "Transpirable e impermeable", img: "web/cubrecolchones-cubrecolchon-bamboo.webp" },
     { id: "cobertor-ligero", s: "hotel", d: "Flanel 300 gramos" },
     { id: "protectores-almohada", s: "hotel", d: "Cuatro líneas", img: "web/protectores-almohada-protector-almohada.webp", size: "wide" },
