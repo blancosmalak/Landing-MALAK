@@ -214,7 +214,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             const textoWhatsApp = [
-                "Hola, MALAK. Me gustaría solicitar información y agendar una visita.",
+                "Hola, MALAK. Me gustaría solicitar información y asesoría.",
                 "",
                 `Nombre: ${nombre}`,
                 `Teléfono: ${telefono}`,
