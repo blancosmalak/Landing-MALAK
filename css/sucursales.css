@@ -17,3 +17,4 @@
 .branch-map{background:var(--green,#1e4a3b);color:#fff}
 .branch-wa{border:1.5px solid var(--line,rgba(30,74,59,.2));color:var(--green,#1e4a3b)}
 @media(max-width:860px){.branches-grid{grid-template-columns:1fr}.branches-section{padding:52px 18px}}
+.branches-note{margin:18px 0 0;font-size:14px;color:#5d6a64}
