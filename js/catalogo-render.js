@@ -58,6 +58,7 @@
     ${p.sz.length > 1 ? `<div class="sizes">${p.sz.map((x, i) => `<button type="button" data-z="${i}" aria-pressed="${i === s.z}">${esc(x[0])}</button>`).join("")}</div>` : ""}
     ${specs(p, z)}
     ${p.c ? `<div class="dots${photoDots ? " ph" : ""}">${p.c.map((c, i) => `<button type="button" class="dot" data-c="${i}" aria-pressed="${i === s.c}" aria-label="${esc(c.n)}" title="${esc(c.n)}" style="background:${fill(c)}"></button>`).join("")}</div><div class="cname">${esc(p.c[s.c].n)}</div>` : ""}
+    ${p.care ? `<a class="care-link" href="${p.care}">Ver cuidados →</a>` : ""}
     <div class="acts"><button type="button" class="cta ghost" data-open="1">Ver detalle</button><button type="button" class="cta" data-add="1">+ Agregar</button></div>
   </div>
 </article>`;

@@ -55,7 +55,7 @@ function header(waMsg, active) {
   return `<header class="mk-header"><div class="wrap bar">
   <a class="brand" href="./index.html" aria-label="Ir al inicio de MALAK"><img src="./img/logo.png" alt="MALAK Distribuidora de Blancos" width="120" height="40"></a>
   <nav class="mk-nav" id="mkNav" aria-label="Navegación principal">
-    <a href="./catalogo.html" aria-current="page">Catálogo</a>
+    <a href="./catalogo.html"${active === "recursos" ? "" : ' aria-current="page"'}>Catálogo</a>
     <a href="./nosotros.html">Nosotros</a>
     <details class="mk-drop">
       <summary>Recursos <span aria-hidden="true">⌄</span></summary>
@@ -63,6 +63,7 @@ function header(waMsg, active) {
         <a href="./capacitacion.html"><strong>Capacitación para hoteles</strong><span>Guía de lavandería y cuidado de blancos</span></a>
         <a href="./calculadora-lavanderia.html"><strong>Calculadora de costos</strong><span>Calcula el costo de tus procesos de lavandería</span></a>
         <a href="./costo-por-habitacion.html"><strong>Costo por habitación</strong><span>Calcula cuánto te cuesta operar cada habitación vendida</span></a>
+        <a href="./cuidados.html"><strong>Cuidados por producto</strong><span>Cómo lavar y conservar tus blancos</span></a>
       </div>
     </details>
     <a class="mk-phone-m" href="https://wa.me/${data.wa}" target="_blank" rel="noopener">951 113 3384</a>
@@ -70,7 +71,7 @@ function header(waMsg, active) {
   <a class="mk-phone" href="https://wa.me/${data.wa}" target="_blank" rel="noopener">951 113 3384</a>
   <a class="cta" href="./index.html#solicitud">Contáctanos</a>
   <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mkNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-</div>${active ? "\n" + catnav(active) : ""}</header>`;
+</div>${active && active !== "recursos" ? "\n" + catnav(active) : ""}</header>`;
 }
 
 function shared(waMsg) {
@@ -206,6 +207,116 @@ ${R.grid(page, "todas")}
 ${shared(waMsg)}`;
 }
 
+
+/* ---------- Cuidados por producto ---------- */
+function cuidadosPage() {
+  const waMsg = "Hola, tengo una duda sobre el cuidado de mis blancos MALAK.";
+  return head("Cuidados por producto: cómo lavar y conservar tus blancos | MALAK",
+    "Guías de MALAK para lavar, secar y conservar blancos hoteleros. Empieza con la almohada hotelera 500 hilos Premium: ficha técnica, frecuencia de lavado y protocolo de cuidado.",
+    "cuidados.html", null) + ` data-page="cuidados">
+${header(waMsg, "recursos")}
+
+<main class="care-page">
+<section class="wrap">
+  <div class="crumb">Recursos / Cuidados por producto</div>
+  <div class="thero nophoto">
+    <div>
+      <h1>Cuidados por producto</h1>
+      <p class="lead">Guías para lavar, secar y conservar tus blancos MALAK y hacer que duren más en la operación de tu hotel.</p>
+    </div>
+  </div>
+  <nav class="guide-list" aria-label="Guías disponibles">
+    <a class="guide-link" href="#almohada-500-hilos"><small>Almohadas</small><b>Almohada hotelera 500 hilos Premium</b><span>Ficha técnica y guía de cuidado →</span></a>
+  </nav>
+</section>
+
+<article class="wrap guide" id="almohada-500-hilos">
+  <header class="guide-head">
+    <small>Almohadas · Línea Premium</small>
+    <h2>Almohada hotelera 500 hilos Premium</h2>
+    <p>Relleno de microgel siliconizado Down Alternative. Aquí está su ficha técnica, por qué puede apelmazarse y cómo lavarla y conservarla para que dure más.</p>
+  </header>
+
+  <section class="guide-block">
+    <h3>Ficha técnica</h3>
+    <div class="scroll"><table>
+      <thead><tr><th>Especificación</th><th>Standard</th><th>King Size</th></tr></thead>
+      <tbody>
+        <tr><td>Medidas</td><td>70 × 50 cm</td><td>90 × 50 cm</td></tr>
+        <tr><td>Peso del relleno</td><td>1,000 g</td><td>1,500 g</td></tr>
+        <tr><td>Relleno</td><td colspan="2">Gel siliconizado, fibra Down Alternative (hipoalergénico, efecto pluma)</td></tr>
+        <tr><td>Tela exterior</td><td colspan="2">100% algodón de 500 hilos, alta densidad que evita fuga de fibra</td></tr>
+        <tr><td>Acabado</td><td colspan="2">Bies dorado · etiqueta MALAK · empaque al vacío</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="guide-block guide-two">
+    <div>
+      <h3>¿Cómo funciona el microgel siliconizado?</h3>
+      <p>Cada filamento tiene un recubrimiento microscópico de silicón. Así las fibras se deslizan sin trabarse y recuperan su volumen original, a diferencia del poliéster seco convencional, que se enreda con la humedad y la presión.</p>
+      <p>Esa capa solo se pierde con calor extremo, fricción agresiva, suavizantes o cloro.</p>
+    </div>
+    <div class="guide-alert">
+      <h3>¿Por qué se hace bolas?</h3>
+      <p>Cuando el relleno forma grumos en pocos meses, la causa casi nunca es el huésped, sino la lavandería:</p>
+      <ol>
+        <li><b>Calor alto en secadora</b>, como en los ciclos de toallas y sábanas.</li>
+        <li><b>Lavado muy frecuente</b> o diario, con fricción de agitador.</li>
+        <li><b>Suavizante de telas</b>, que deja una película grasa y anula el efecto del silicón.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="guide-block">
+    <h3>Frecuencia de lavado y vida útil</h3>
+    <p>La almohada no se lava a diario. En cada salida de huésped se cambia la funda, y un protector con cierre bloquea grasa, sudor y saliva.</p>
+    <div class="freq">
+      <div><b>Diario</b><span>Cambio y lavado de la funda</span></div>
+      <div><b>Cada 1 a 2 semanas</b><span>Lavado del protector con cierre</span></div>
+      <div><b>Cada 3 a 4 meses</b><span>Lavado completo de la almohada</span></div>
+      <div><b>15 a 25 ciclos</b><span>Vida útil estimada, de 18 a 24 meses de uso*</span></div>
+    </div>
+  </section>
+
+  <section class="guide-block">
+    <h3>Protocolo de lavado y secado</h3>
+    <div class="scroll"><table class="protocol">
+      <thead><tr><th>Etapa</th><th>Haz esto</th><th>Evita</th></tr></thead>
+      <tbody>
+        <tr><td>Preparación</td><td>Revisa costuras y superficie. Verifica que el tambor no tenga rebabas. Separa de textiles con cierres o velcro.</td><td>Lavar junto con prendas ásperas, cierres o velcro.</td></tr>
+        <tr><td>Equipo y carga</td><td>Lavadora de carga frontal. Lava siempre en pares, de 2 en 2, para balancear el tambor.</td><td>Lavadoras con agitador central o sobrecargar el equipo.</td></tr>
+        <tr><td>Agua y ciclo</td><td>Agua fría o tibia, máximo 30 °C, en ciclo delicado o de baja agitación.</td><td>Agua caliente o ciclos pesados y largos.</td></tr>
+        <tr><td>Químicos</td><td>Detergente líquido neutro a la mitad de la dosis normal, con enjuague completo y extracción moderada.</td><td>Cloro, blanqueadores agresivos y suavizantes. No apliques químicos directo sobre la tela.</td></tr>
+        <tr><td>Secado</td><td>Temperatura baja, máximo 45 °C, con 3 o 4 pelotas de lana o de tenis limpias para esponjar.</td><td>Calor alto o secado rápido industrial. No la guardes húmeda.</td></tr>
+        <tr><td>Verificación</td><td>Sacude y redistribuye el relleno. Confirma que el centro esté 100% seco antes de devolverla al servicio.</td><td>Planchar la tela o comprimirla en bolsas plásticas herméticas.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="guide-block">
+    <h3>Operación diaria</h3>
+    <ul class="tips">
+      <li><b>Esponjado al tender la cama:</b> da 2 o 3 palmadas firmes por los costados hacia el centro para devolverle aire y forma.</li>
+      <li><b>Protector siempre:</b> usa un protector de almohada con cierre entre la almohada y la funda para evitar lavados por manchas o sudor.</li>
+      <li><b>Rotación y almacenamiento:</b> alterna la posición de las almohadas cada semana y guárdalas en estantes ventilados y secos, sin peso encima.</li>
+      <li><b>Bolitas en la tela (pilling):</b> son distintas al apelmazamiento del relleno y se asocian a la fricción en lavado y secado. Si pasa, anota el proceso y la frecuencia de lavado y conserva una muestra para revisarlo antes de atribuir la causa.</li>
+    </ul>
+    <p class="note">*El rango de 15 a 25 ciclos (18 a 24 meses) es una referencia estimada de la industria hotelera con cuidado conservador. La duración real depende de cada lavandería y de los químicos que use.</p>
+  </section>
+
+  <div class="guide-cta">
+    <a class="cta" href="./catalogo-almohadas.html#500-hilos">Ver la almohada en el catálogo</a>
+    <a class="cta ghost wa" target="_blank" rel="noopener" href="${waLink(waMsg)}">Preguntar por WhatsApp</a>
+  </div>
+</article>
+</main>
+
+${shared(waMsg)}`;
+}
+
+fs.writeFileSync(path.join(ROOT, "cuidados.html"), cuidadosPage());
+console.log("cuidados.html");
 fs.writeFileSync(path.join(ROOT, "catalogo.html"), catalogPage());
 console.log("catalogo.html");
 for (const id of Object.keys(data.pages)) {

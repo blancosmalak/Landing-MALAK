@@ -214,6 +214,7 @@
           cols: ["Medida", "Peso", "Cualidad"],
           sz: [["Estándar", "50×70 cm", "900 g", "Resistente"], ["King", "50×90 cm", "1300 g", "Resistente"]] },
         { id: "500-hilos", n: "500 Hilos Premium", g: "hotel", t: "Se vende por par", u: "pares",
+          care: "./cuidados.html#almohada-500-hilos",
           d: "La almohada de mayor peso de la colección.",
           img: ["web/almohadas-almohada-500-hilos.webp"],
           cols: ["Medida", "Peso", "Cualidad"],

@@ -75,6 +75,7 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeLayers(); });
 
   /* ---------- Portada: buscador y filtro ---------- */
+  if (!page && !$("q")) { renderQuote(); return; }
   if (!page) {
     const list = R.catList(D);
     let seg = "todo";

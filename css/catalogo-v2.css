@@ -245,3 +245,31 @@ body:not([data-page=catalogo]) .filters{top:117px}
 }
 .photo.contain{background:#fff;border:1px solid var(--line)}
 .photo.contain img{object-fit:contain;padding:12%}
+
+/* ---------- Cuidados por producto ---------- */
+.care-link{font-size:14px;font-weight:600;color:var(--green);text-decoration:none}
+.guide-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;padding-bottom:30px}
+.guide-link{display:flex;flex-direction:column;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;text-decoration:none}
+.guide-link small{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--olive)}
+.guide-link b{font:700 19px "Inter Tight",sans-serif}
+.guide-link span{color:var(--green);font-weight:600;font-size:14px}
+.guide{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px;margin-bottom:64px;scroll-margin-top:90px}
+.guide-head small{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--olive)}
+.guide-head h2{margin:8px 0 10px}
+.guide-head p{color:var(--mute);max-width:46em}
+.guide-block{margin-top:32px}
+.guide-block h3{margin-bottom:12px;font-size:22px}
+.guide-block p{color:var(--ink);margin-bottom:10px;max-width:52em}
+.guide-two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.guide-alert{background:var(--chip);border-radius:20px;padding:20px}
+.guide-alert ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.freq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+.freq div{background:var(--chip);border-radius:18px;padding:16px}
+.freq b{display:block;font:800 20px "Inter Tight",sans-serif;color:var(--green);margin-bottom:4px}
+.freq span{font-size:14px;color:var(--mute)}
+.guide td{white-space:normal;vertical-align:top}
+.protocol td:first-child{font-weight:700;white-space:nowrap}
+.protocol td:nth-child(3){color:#8a3b2e}
+.tips{margin:0;padding-left:20px;display:grid;gap:10px}
+.guide-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px}
+@media(max-width:760px){.guide{padding:22px;border-radius:22px}.guide-two{grid-template-columns:1fr}.freq{grid-template-columns:1fr 1fr}.protocol{min-width:560px}}
