@@ -400,6 +400,70 @@
       ]
     },
 
+    /* ---------------- LIMPIEZA Y LAVANDERÍA (SWIPE) ---------------- */
+    limpieza: {
+      file: "catalogo-limpieza.html",
+      name: "Limpieza y lavandería Swipe",
+      title: "Limpieza y lavandería Swipe",
+      seo: "Productos Swipe para lavandería y limpieza de hoteles: HLD, Colors, OxyMax, Swipe, Soft, Somthin’else, Brite y Brite Gel. Presentaciones, precios y cotización por WhatsApp.",
+      area: "Hotelería",
+      lead: "La línea Swipe para lavar, desmanchar y cuidar tus blancos, y para la limpieza de baños. Elige la presentación y agrégala a tu cotización.",
+      hero: "alianzas/swipe.png",
+      heroAlt: "Logotipo de la línea Swipe",
+      heroFit: "contain",
+      cta: "Cotizar productos Swipe",
+      qty: 1,
+      groups: [["lavanderia", "Lavandería"], ["banos", "Baños y mantenimiento"]],
+      note: "Precios por presentación. Pueden cambiar sin previo aviso; te confirmamos precio y disponibilidad al cotizar. Consulta cómo usar cada producto en la guía de Capacitación para hoteles.",
+      products: [
+        { id: "hld", n: "HLD", g: "lavanderia", t: "Lavado base", u: "piezas",
+          d: "Detergente en polvo concentrado con blanqueador. Es la base de cada lavada.",
+          info: [["Uso", "40 g por cada 20 kg de ropa"], ["En remojo", "2 g por cada 1 kg"]],
+          img: [], mono: ["HLD", "lavado base"],
+          cols: ["Precio"],
+          sz: [["Caja 4 kg", "$818.00"], ["Cubeta 16 kg", "$3,042.50"]] },
+        { id: "colors", n: "Colors", g: "lavanderia", t: "Alta eficiencia", u: "piezas",
+          d: "Detergente líquido concentrado para lavadoras de alta eficiencia.",
+          info: [["Uso", "En el compartimento de detergente, según la carga"]],
+          img: [], mono: ["Colors", "alta eficiencia"],
+          cols: ["Precio"],
+          sz: [["Envase 1 L", "$204.00"], ["Envase 3.5 L", "$612.00"], ["Porrón 20 L", "$2,964.00"]] },
+        { id: "oxymax", n: "OxyMax", g: "lavanderia", t: "Quitamanchas", u: "piezas",
+          d: "Quitamanchas en polvo con oxígeno activo, para manchas difíciles y prelavado.",
+          info: [["Uso", "1 tapa por carga de 4–5 kg"]],
+          img: [], mono: ["OxyMax", "quitamanchas"],
+          cols: ["Precio"],
+          sz: [["Bote 900 g", "$239.00"]] },
+        { id: "swipe", n: "Swipe", g: "lavanderia", t: "Desengrasante", u: "piezas",
+          d: "Limpiador líquido multiusos. Tratamiento previo para manchas de grasa y limpieza general del hotel.",
+          info: [["Diluciones", "Ligera 1:100 · Normal 1:12 · Pesada 1:4"]],
+          img: [], mono: ["Swipe", "desengrasante"],
+          cols: ["Precio"],
+          sz: [["Envase 1 L", "$191.00"], ["Bote 5 L", "$813.00"], ["Porrón 20 L", "$2,009.00"]] },
+        { id: "soft", n: "Soft", g: "lavanderia", t: "Acabado final", u: "piezas",
+          d: "Suavizante de telas concentrado, al final del proceso.",
+          info: [["Uso", "30 ml por carga de 4–5 kg"]],
+          img: [], mono: ["Soft", "suavizante"],
+          cols: ["Precio"],
+          sz: [["Envase 1 L", "$187.00"], ["Envase 3.5 L", "$561.00"], ["Porrón 20 L", "$2,376.50"]] },
+        { id: "somthinelse", n: "Somthin’else", g: "lavanderia", t: "Textiles delicados", u: "piezas",
+          d: "Shampoo neutro multiusos de pH neutro para textiles delicados, blancos, toallas y superficies.",
+          img: [], mono: ["Somthin’else", "pH neutro"],
+          cols: ["Precio"],
+          sz: [["Envase 1 L", "$235.00"], ["Envase 3.5 L", "$703.00"], ["Porrón 20 L", "$2,841.00"]] },
+        { id: "brite", n: "Brite", g: "banos", t: "Baños y mantenimiento", u: "piezas",
+          d: "Limpiador líquido para baños. También ayuda a limpiar la lavadora y remover sarro.",
+          img: [], mono: ["Brite", "baños"],
+          cols: ["Precio"],
+          sz: [["1 L", "$181.00"], ["3.5 L", "$543.00"], ["5 L", "$719.00"], ["20 L", "$1,757.50"]] },
+        { id: "brite-gel", n: "Brite Gel", g: "banos", t: "Baños y mantenimiento", u: "piezas",
+          d: "Presentación en gel con mayor adherencia en azulejos, WC y regaderas.",
+          img: [], mono: ["Brite Gel", "baños"],
+          cols: ["Precio"],
+          sz: [["1 L", "$192.00"], ["3.5 L", "$576.00"], ["5 L", "$776.00"], ["20 L", "$1,966.00"]] }
+      ]
+    },
+
     /* ---------------- COBERTORES (HOGAR) ---------------- */
     cobertores: {
       file: "catalogo-cobertores.html",
@@ -473,6 +537,7 @@
     { id: "cubrecolchones", s: "hotel", d: "Transpirable e impermeable", img: "web/cubrecolchones-cubrecolchon-bamboo.webp" },
     { id: "cobertor-ligero", s: "hotel", d: "Flanel 300 gramos" },
     { id: "protectores-almohada", s: "hotel", d: "Cuatro líneas", img: "web/protectores-almohada-protector-almohada.webp", size: "wide" },
+    { id: "limpieza", s: "hotel", d: "Línea Swipe para lavandería y baños", size: "wide" },
     { id: "artesanales", s: "hotel", n: "Productos artesanales", d: "Próximamente", soon: true, size: "wide" }
   ];
 

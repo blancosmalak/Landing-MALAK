@@ -61,7 +61,7 @@ function header(waMsg, active) {
       <summary>Recursos <span aria-hidden="true">⌄</span></summary>
       <div class="mk-drop-menu">
         <a href="./capacitacion.html"><strong>Capacitación para hoteles</strong><span>Guía de lavandería y cuidado de blancos</span></a>
-        <a href="./calculadora-costos-malak_1.html"><strong>Calculadora de costos</strong><span>Calcula el costo de tus procesos de lavandería</span></a>
+        <a href="./calculadora-lavanderia.html"><strong>Calculadora de costos</strong><span>Calcula el costo de tus procesos de lavandería</span></a>
         <a href="./costo-por-habitacion.html"><strong>Costo por habitación</strong><span>Calcula cuánto te cuesta operar cada habitación vendida</span></a>
       </div>
     </details>
@@ -189,7 +189,7 @@ ${header(waMsg, id)}
       <p class="lead">${esc(page.lead)}</p>
       <a class="cta wa" target="_blank" rel="noopener" href="${waLink(waMsg)}">${esc(page.cta)}</a>
     </div>
-    ${hero ? `<div class="photo"><img src="${hero}" alt="${esc(page.heroAlt)}" fetchpriority="high"></div>` : ""}
+    ${hero ? `<div class="photo${page.heroFit === "contain" ? " contain" : ""}"><img src="${hero}" alt="${esc(page.heroAlt)}" fetchpriority="high"></div>` : ""}
   </div>
 </section>
 ${groups}

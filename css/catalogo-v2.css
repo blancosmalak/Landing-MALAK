@@ -243,3 +243,5 @@ body:not([data-page=catalogo]) .filters{top:117px}
   .mk-drop-menu{position:static;box-shadow:none;border:0;padding:0 0 0 8px;min-width:0;background:transparent}
   .mk-phone-m{display:block;color:var(--green)!important;font-weight:700}
 }
+.photo.contain{background:#fff;border:1px solid var(--line)}
+.photo.contain img{object-fit:contain;padding:12%}
