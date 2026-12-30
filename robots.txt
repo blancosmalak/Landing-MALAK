@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin-promociones.html
+Disallow: /baja-email.html
+
+Sitemap: https://blancosmalak.com/sitemap.xml
