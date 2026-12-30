@@ -114,7 +114,7 @@
       cta: "Cotizar sábanas",
       qty: 10,
       groups: [["juegos", "Juegos hoteleros"], ["color", "De color"], ["planas", "Planas y fundas"]],
-      note: "Colores sujetos a disponibilidad. Disponibilidad sujeta a existencia al momento de cotizar.",
+      note: "Colores sujetos a disponibilidad. Disponibilidad sujeta a existencia al momento de cotizar. La línea de 500 hilos es de producción muy limitada y se surte bajo pedido.",
       compare: {
         type: "table",
         title: "Compara los juegos hoteleros",
@@ -125,7 +125,7 @@
           ["200 hilos", "50/50", "35 cm", "Individual a King"],
           ["250 hilos", "60% algodón · 40% poliéster", "35 cm", "Individual a King"],
           ["300 hilos", "100% algodón", "40 cm", "Individual a King"],
-          ["500 hilos", "100% algodón", "40 cm", "Matrimonial a King · bajo pedido"]
+          ["500 hilos", "100% algodón", "40 cm", "Matrimonial a King · bajo pedido, disponibilidad limitada"]
         ]
       },
       products: [
@@ -150,7 +150,7 @@
           cols: ["Cajón", "Fundas"],
           sz: [["Individual", "40 cm", "1 de 40×70"], ["Matrimonial", "40 cm", "2 de 40×70"], ["Queen", "40 cm", "2 de 40×70"], ["King Size", "40 cm", "2 de 50×90"]] },
         { id: "juego-500", n: "Juego 500 hilos", g: "juegos", t: "100% algodón", u: "juegos", badge: "Bajo pedido",
-          d: "Producción limitada disponible bajo pedido. Cajón de 40 cm.",
+          d: "Cajón de 40 cm. Disponibilidad muy limitada: se trabaja bajo pedido y la confirmamos al cotizar.",
           img: [], mono: ["500", "hilos"],
           cols: ["Cajón", "Fundas"],
           sz: [["Matrimonial", "40 cm", "2 de 50×70"], ["Queen", "40 cm", "2 de 50×70"], ["King Size", "40 cm", "2 de 50×90"]] },
