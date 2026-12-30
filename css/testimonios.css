@@ -1,0 +1,19 @@
+/* Testimonios de clientes (inicio) */
+.testimonials-section { background: var(--cream, #f7f3e9); padding: 90px 20px; }
+.testimonials-inner { max-width: 1100px; margin: 0 auto; }
+.testimonials-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); justify-content: center; }
+.testimonials-grid:has(> :only-child) { grid-template-columns: minmax(0, 760px); }
+.testimonial-card { position: relative; margin: 0; background: var(--white, #fff); border: 1px solid var(--line, rgba(30,74,59,.14)); border-radius: 22px; padding: 38px 34px 30px; box-shadow: 0 14px 36px rgba(18,40,31,.07); display: flex; flex-direction: column; gap: 22px; }
+.testimonial-card::before { content: "\201C"; position: absolute; top: 6px; left: 24px; font: 700 4.6rem/1 "Archivo", serif; color: var(--gold, #a9a55c); opacity: .55; }
+.testimonial-card blockquote { margin: 0; font-size: 1.06rem; line-height: 1.7; color: var(--charcoal, #2b2b26); }
+.testimonial-card figcaption { display: flex; flex-direction: column; gap: 3px; padding-top: 18px; border-top: 1px solid var(--line, rgba(30,74,59,.14)); }
+.testimonial-name { font: 600 1rem "Archivo", sans-serif; color: var(--green, #1e4a3b); }
+.testimonial-role { font-size: .88rem; color: #6c6b62; }
+.testimonial-place { margin-top: 6px; font-size: .9rem; font-weight: 600; color: var(--green, #1e4a3b); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; width: fit-content; }
+.testimonial-place:hover, .testimonial-place:focus-visible { text-decoration: underline; }
+.testimonial-place svg { flex: none; }
+@media (max-width: 700px) {
+  .testimonials-section { padding: 64px 18px; }
+  .testimonial-card { padding: 34px 22px 24px; }
+  .testimonial-card blockquote { font-size: 1rem; }
+}
