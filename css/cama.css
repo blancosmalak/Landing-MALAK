@@ -1,0 +1,45 @@
+/* Cama que se arma al bajar la página (inicio) */
+.cama-arma { background: var(--cream-light, #fbf9f4); padding: 56px 20px; }
+.cama-sticky { max-width: 1100px; margin: 0 auto; display: grid; gap: 18px 40px; grid-template-columns: 1.35fr 1fr; grid-template-areas: "head head" "stage steps"; align-items: center; }
+.cama-head { grid-area: head; text-align: center; }
+.cama-head h2 { font-family: "Archivo", sans-serif; color: var(--green, #1e4a3b); font-size: clamp(1.5rem, 4.2vw, 2.4rem); margin: 6px 0 0; line-height: 1.1; }
+.cama-hint { margin: 8px 0 0; font-size: .85rem; color: #7b7a70; transition: opacity .3s; }
+.cama-hint::after { content: " ↓"; }
+.cama-stage { grid-area: stage; }
+.cama-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.cama-svg a { cursor: pointer; }
+.cama-svg a:focus-visible { outline: 2px solid var(--gold, #a9a55c); outline-offset: 2px; }
+.cama-steps { grid-area: steps; list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; counter-reset: cama; }
+.cama-steps li { counter-increment: cama; position: relative; padding: 8px 10px 8px 42px; border-radius: 12px; transition: opacity .35s, background-color .35s, transform .35s; }
+.cama-steps li::before { content: counter(cama); position: absolute; left: 10px; top: 9px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font: 600 .72rem "Inter", sans-serif; color: #fff; background: var(--green, #1e4a3b); }
+.cama-steps a { color: inherit; text-decoration: none; display: block; }
+.cama-steps a:hover b, .cama-steps a:focus-visible b { text-decoration: underline; }
+.cama-steps b { display: block; font: 600 .98rem "Archivo", sans-serif; color: var(--charcoal, #2b2b26); }
+.cama-steps span { display: block; font-size: .84rem; color: #6c6b62; margin-top: 2px; }
+.cama-steps a b::after { content: " →"; color: var(--gold, #a9a55c); }
+.cama-steps li.now { background: #fff; box-shadow: 0 6px 18px rgba(18, 40, 31, .08); }
+
+/* Solo con animación activa (JS y sin "reducir movimiento") */
+.cama-arma.anim { height: 260vh; padding: 0 20px; }
+.cama-arma.anim .cama-sticky { position: sticky; top: 0; height: 100vh; height: 100svh; align-content: center; }
+.cama-arma.anim .cama-steps li { opacity: .32; }
+.cama-arma.anim .cama-steps li.on { opacity: 1; }
+.cama-arma.anim .cm-layer { will-change: transform, opacity; }
+.cama-arma.done .cama-hint { opacity: 0; }
+
+@media (max-width: 800px) {
+  .cama-sticky { grid-template-columns: 1fr; grid-template-areas: "head" "stage" "steps"; gap: 10px; }
+  .cama-arma.anim .cama-sticky { padding: 64px 0 12px; align-content: start; }
+  .cama-stage { max-width: 520px; margin: 0 auto; width: 100%; }
+  .cama-steps { gap: 2px; }
+  .cama-steps li { padding: 5px 8px 5px 38px; }
+  .cama-steps li::before { width: 20px; height: 20px; top: 6px; left: 9px; }
+  .cama-steps b { font-size: .9rem; }
+  .cama-steps span { font-size: .78rem; }
+  /* En celular solo se lee la capa del momento, para que quepa en pantalla */
+  .cama-arma.anim .cama-steps span { display: none; }
+  .cama-arma.anim .cama-steps li.now span { display: block; }
+}
+@media (max-height: 640px) and (max-width: 800px) {
+  .cama-arma.anim .cama-steps span { display: none !important; }
+}
